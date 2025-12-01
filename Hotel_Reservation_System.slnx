@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Application/Application.csproj" />
+    <Project Path="Domain/Domain.csproj" />
+    <Project Path="Infrastructure/Infrastructure.csproj" Id="95a13808-d410-47de-af26-58921b9e3f18" />
+  </Folder>
+  <Project Path="Hotel Reservation System/Hotel Reservation System.csproj" />
+</Solution>
